@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartOrder</title>
+</head>
+<body>
+    <h1>SmartOrder Management</h1>
+
+    <h2>Available Orders</h2>
+
+    <ul>
+        {% for order in orders %}
+        <li>
+            {{ order.product }} -
+            Quantity: {{ order.quantity }}
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
